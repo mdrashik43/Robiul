@@ -1,38 +1,30 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=140&section=header&text=%3E_%20Robiul%20Islam&fontSize=52&fontColor=00ff41&fontAlignY=50&stroke=00ff41&strokeWidth=1" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Robiul%20Islam&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%40%20United%20International%20University&descSize=18&descAlignY=60&animation=fadeIn" />
 </p>
 
-<!-- Terminal typing animation -->
+<!-- Fancy typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=00FF41&background=0D111700&center=true&vCenter=true&width=700&lines=%24+whoami;robiul_islam+%7C+python_django_dev;%24+cat+education.txt;CSE+%40+United+International+University;%24+echo+%22always+shipping%22" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+%7C+Django+Developer;CSE+Undergraduate+at+UIU;Building+scalable+web+applications;Always+learning%2C+always+shipping" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINK"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=0d1117&color=00ff41"/></a>
-  <a href="mailto:you@email.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=0d1117&color=00ff41"/></a>
-  <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff41&labelColor=0d1117&color=00ff41"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINK"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:you@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 
 ---
 
-## `~/about`
-```bash
-$ whoami
-robiul_islam
+## 👨‍💻 About Me
+I'm Robiul Islam, a Computer Science & Engineering student at **United International University (UIU), Dhaka, Bangladesh**, focused on **backend development with Python and Django**. I enjoy building clean, practical web applications and solving problems. I'm currently looking for internship and collaboration opportunities.
 
-$ cat profile.json
-{
-  "name": "Robiul Islam",
-  "role": "Python | Django Developer",
-  "education": "B.Sc. in CSE @ United International University (UIU)",
-  "location": "Dhaka, Bangladesh",
-  "focus": ["Backend Development", "REST APIs", "Problem Solving"],
-  "status": "Open to internships & collaboration"
-}
-```
+## 🎓 Education
+| Institution | Degree | Status |
+|---|---|---|
+| United International University (UIU) | B.Sc. in Computer Science & Engineering | 🎯 Currently Studying |
 
-## `~/stack`
+## 🧰 Tech Stack
 
 **Backend**
 <p>
@@ -44,14 +36,14 @@ $ cat profile.json
 **Frontend**
 <p>
   <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26"/>
-  <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6"/>
+  <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=33A9DC"/>
   <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
 </p>
 
 **Databases & Tools**
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-  <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=6EA8E0"/>
+  <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=5FA8D3"/>
   <img src="https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=0F80CC"/>
   <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032"/>
   <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
@@ -59,32 +51,27 @@ $ cat profile.json
 
 **Languages**
 <p>
-  <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00599C"/>
-  <img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
+  <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=5C9DD6"/>
+  <img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=5C9DD6"/>
   <img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00"/>
 </p>
 
-## `~/currently`
-```bash
-> studying   : B.Sc. in CSE @ UIU
-> building   : your Django project
-> learning   : REST APIs, Docker, DSA
-> open_to    : internships, freelance, open-source
-```
+## 🚀 Currently
+- 🎓 Pursuing B.Sc. in CSE at **UIU**
+- 🔭 Working on: *your Django project*
+- 🌱 Learning: REST APIs, Docker, Data Structures & Algorithms
+- 🤝 Open to: internships, freelance, and open-source collaboration
 
-## `~/stats`
+## 📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=gotham&hide_border=true&bg_color=0d1117&title_color=00ff41" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-## `~/contact`
-```bash
-$ ./connect.sh --collab --internship
-> Feel free to reach out. Let's build something great.
-```
+## 📫 Let's Connect
+Feel free to reach out for collaborations, opportunities, or just to talk tech.
 
 <!-- Footer banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&section=footer&stroke=00ff41&strokeWidth=1" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" />
 </p>
