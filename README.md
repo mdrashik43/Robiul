@@ -5,7 +5,7 @@
 
 <!-- Fancy typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+%7C+Django+Developer;CSE+Undergraduate+at+UIU;Building+scalable+web+applications;Always+learning%2C+always+shipping" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+%7C+Django+%7C+React+Developer;CSE+Undergraduate+at+UIU;Building+scalable+web+applications;Always+learning%2C+always+shipping" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 ---
 
 ## 👨‍💻 About Me
-I'm Robiul Islam, a Computer Science & Engineering student at **United International University (UIU), Dhaka, Bangladesh**, focused on **backend development with Python and Django**. I enjoy building clean, practical web applications and solving problems. I'm currently looking for internship and collaboration opportunities.
+I'm Robiul Islam, a Computer Science & Engineering student at **United International University (UIU), Dhaka, Bangladesh**, focused on **full-stack development with Python, Django, and React**. I enjoy building clean, practical web applications and solving problems. I'm currently looking for internship and collaboration opportunities.
 
 ## 🎓 Education
 | Institution | Degree | Status |
@@ -38,6 +38,7 @@ I'm Robiul Islam, a Computer Science & Engineering student at **United Internati
   <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26"/>
   <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=33A9DC"/>
   <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
 
 **Databases & Tools**
@@ -58,8 +59,8 @@ I'm Robiul Islam, a Computer Science & Engineering student at **United Internati
 
 ## 🚀 Currently
 - 🎓 Pursuing B.Sc. in CSE at **UIU**
-- 🔭 Working on: *your Django project*
-- 🌱 Learning: REST APIs, Docker, Data Structures & Algorithms
+- 🔭 Working on: *your Django + React project*
+- 🌱 Learning: React + Django REST integration, Docker, Data Structures & Algorithms
 - 🤝 Open to: internships, freelance, and open-source collaboration
 
 ## 📊 GitHub Stats
